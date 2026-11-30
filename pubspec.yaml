@@ -8,18 +8,19 @@ environment:
   sdk: ^3.9.2
   flutter: ">=1.17.0"
 
-dependencies:
+dependencies:  
   flutter:
     sdk: flutter
   flutter_controls_auth:
     git:
       url: https://github.com/fermi-ad/flutter-controls-auth.git
-      ref: main
+      #ref: main
+    version: ^0.8.0
   dart_gql_acsys:
     git:
-      url: https://github.com/fermi-ad/dart-gql-acsys.git
-      ref: main
-
+     url: https://github.com/fermi-ad/dart-gql-acsys.git
+     ref: graphql-flutter-refactor
+  
 dev_dependencies:
   flutter_test:
     sdk: flutter
