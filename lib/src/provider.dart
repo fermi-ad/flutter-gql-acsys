@@ -51,6 +51,7 @@ final class ACSysProvider extends StatefulWidget {
   /// - [port] is the port number to use to communite with the GraphQL service.
   /// - [key] is an optional identifier for the widget.
 
+  @Deprecated('Use factory() instead.')
   static ACSysProvider Function({required Widget child}) factoryUsingPort({
     required int port,
     Key? key,
